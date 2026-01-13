@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Voice ChatGPT</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎤 Voice ChatGPT</h1>
+</header>
+
+<main>
+    <div class="controls">
+        <button id="startBtn">🎙 Start Listening</button>
+        <button id="stopBtn">🔇 Mute</button>
+    </div>
+
+    <div class="text-controls">
+        <label>Text Size</label>
+        <input type="range" min="14" max="28" value="18" id="fontSizeSlider">
+    </div>
+
+    <section>
+        <h3>Recognized Question</h3>
+        <div id="questionBox"></div>
+    </section>
+
+    <section>
+        <h3>ChatGPT Answer</h3>
+        <pre id="answerBox"></pre>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

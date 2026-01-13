@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont;
+    background: #f4f4f4;
+}
+
+header {
+    background: #000;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+main {
+    padding: 15px;
+}
+
+button {
+    padding: 14px;
+    margin: 5px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    background: #007aff;
+    color: white;
+}
+
+.controls {
+    text-align: center;
+}
+
+.text-controls {
+    margin: 15px 0;
+}
+
+#questionBox, #answerBox {
+    background: white;
+    padding: 12px;
+    border-radius: 8px;
+    min-height: 80px;
+    font-size: 18px;
+    white-space: pre-wrap;
+}
